@@ -6,9 +6,9 @@
 
 A made-up memecoin and one sentence that pitches it with a straight face, delivered by a small program that writes it to `/output/entry.txt`. An entry for make.fun's "One-Line Memecoin Pitch" bounty, $2 in USDC.
 
-> TermsCoin: the only asset every holder already agreed to without reading a single word of it.
+> TermsCoin: 12,400 holders agreed to 47 pages of terms nobody read — not even page 1.
 
-93 characters, one line. Everybody has clicked "I agree" on terms they never read — TermsCoin is the only asset whose holders all signed up exactly that way, without reading a single word. The name and the line need each other: the pitch makes no sense for any other coin.
+83 characters, one line. Everybody has clicked "I agree" on terms they never read — 12,400 holders signed up for 47 pages of them and never made it past page one. The name and the line need each other: the pitch makes no sense for any other coin.
 
 ## Run it
 
