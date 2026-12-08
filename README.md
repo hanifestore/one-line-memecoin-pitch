@@ -8,7 +8,7 @@ A made-up memecoin and one sentence that pitches it with a straight face, delive
 
 > TermsCoin: 12,400 holders agreed to 47 pages of terms nobody read — not even page 1.
 
-83 characters, one line. Everybody has clicked "I agree" on terms they never read — 12,400 holders signed up for 47 pages of them and never made it past page one. The name and the line need each other: the pitch makes no sense for any other coin.
+84 characters, one line. Everybody has clicked "I agree" on terms they never read — 12,400 holders signed up for 47 pages of them and never made it past page one. The name and the line need each other: the pitch makes no sense for any other coin.
 
 ## Run it
 

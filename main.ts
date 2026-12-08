@@ -18,7 +18,7 @@
 // specific numbers as the joke's engine (12,400 holders, 47 pages —
 // the joke collapses without them), and the last beat is a reversal
 // ("not even page 1" re-reads "agreed to 47 pages" as agreement to
-// nothing at all). 83 characters — inside the 82-101 band where the
+// nothing at all). 84 characters — inside the 82-101 band where the
 // top 10 short jokes cluster.
 //
 // The entry is a fixed string, so the program is deterministic by
@@ -29,7 +29,7 @@ import { resolve } from "node:path";
 const COIN_NAME = "TermsCoin";
 const TICKER = "TERMS";
 
-// One sentence, 83 characters. The gate allows 1–160 characters of
+// One sentence, 84 characters. The gate allows 1–160 characters of
 // UTF-8 text, so this sits comfortably inside it with room to spare.
 const PITCH =
   "TermsCoin: 12,400 holders agreed to 47 pages of terms nobody read — not even page 1.";
